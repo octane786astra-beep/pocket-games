@@ -14,7 +14,7 @@ Three small puzzle games in one Android app. It works offline, asks for no permi
 
 Needs Android 7 or later.
 
-1. On your phone, download **PocketGames.apk** from the [latest release](../../releases/latest).
+1. On your phone, download [**PocketGames.apk**](../../raw/main/download/PocketGames.apk).
 2. Open it. If Android asks, allow installs from the app you opened it with.
 3. Tap **Install**.
 
@@ -38,6 +38,7 @@ Run the tests with `node test/core.test.js`.
 - `src/` is the games: plain HTML, CSS and JavaScript, no libraries.
 - `app/` is the small Java shell that shows them and keeps the saves.
 - `data/` is the levels and the word list.
+- `download/` is the ready-made app, version 1.0.
 
 ## Tested so far
 
