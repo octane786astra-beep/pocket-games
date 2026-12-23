@@ -10,6 +10,8 @@ Three small puzzle games in one Android app. It works offline, asks for no permi
 - **Quilt:** cover the board with patches, one number in each.
 - **Quint:** find the five-letter word in six tries.
 
+The [wiki](wiki/Home.md) has how to play, building, and how saves work.
+
 ## Install
 
 Needs Android 7 or later.
@@ -29,7 +31,7 @@ sudo apt install nodejs default-jdk-headless curl aapt zipalign apksigner dalvik
 ./build.sh
 ```
 
-The app lands in `build/PocketGames.apk`, signed with a test key made on your computer. The [wiki](../../wiki) says how to use your own key.
+The app lands in `build/PocketGames.apk`, signed with a test key made on your computer. The [wiki](wiki/Building-the-app.md) says how to use your own key.
 
 Run the tests with `node test/core.test.js`.
 
