@@ -1,0 +1,8 @@
+build/
+libs/
+keys/
+*.jks
+*.keystore
+*pass*.txt
+*.idsig
+.DS_Store

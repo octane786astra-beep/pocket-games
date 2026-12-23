@@ -1,0 +1,7 @@
+<resources>
+  <color name="ground">#F2F2F7</color><color name="ink">#000000</color>
+  <style name="Main" parent="@android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:windowBackground">@color/ground</item><item name="android:colorAccent">#4A54E1</item>
+    <item name="android:statusBarColor">@android:color/transparent</item><item name="android:navigationBarColor">@android:color/transparent</item><item name="android:windowDrawsSystemBarBackgrounds">true</item>
+  </style>
+</resources>

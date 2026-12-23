@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; img-src data:">
+<title>Pocket Games</title><style>/*FONT*//*CSS*/</style></head><body>
+<div id="home" class="screen"><div class="in"><header id="homehead"><h1>Pocket Games</h1><button class="round" data-a="settings" aria-label="Settings"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M3 7h9M18 7h3M3 17h3M12 17h9"/><circle cx="15" cy="7" r="3"/><circle cx="9" cy="17" r="3"/></svg></button></header>
+<div id="tiles"><button class="tile" data-g="thread"><canvas></canvas><div class="cap"><b></b><span></span></div><div class="go"></div></button><button class="tile" data-g="quilt"><canvas></canvas><div class="cap"><b></b><span></span></div><div class="go"></div></button><button class="tile" data-g="quint"><canvas></canvas><div class="cap"><b></b><span></span></div><div class="go"></div></button></div></div></div>
+<div id="shade"></div>
+<div id="game" class="screen off" style="transform:translateX(104%)">
+<div id="nav"><button class="navbtn back" data-a="back" aria-label="Back to games"><svg width="24" height="24" viewBox="0 0 24 24" stroke-width="2.6"><path d="M15 4l-8 8 8 8"/></svg><span>Games</span></button><div class="mid"><div id="mid1"></div><small id="mid2"></small></div>
+<div style="display:flex"><button class="navbtn" id="hint" data-a="hint" aria-label="Hint"><svg width="25" height="25" viewBox="0 0 24 24"><path d="M9 18h6M10 21.5h4M8.5 14.5C7 13.300 6 11.500 6 9.500a6 6 0 0 1 12 0c0 2-1 3.800-2.500 5-.6.500-.5 1-.5 1h-6s.1-.5-.5-1z"/></svg></button><button class="navbtn" id="more" data-a="more" aria-label="More"><svg width="25" height="25" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.500"/><path d="M7.800 12h.01M12 12h.01M16.200 12h.01" stroke-width="2.600"/></svg></button></div></div>
+<div id="head"><h2 id="title"></h2><time id="time"></time></div>
+<canvas id="board" tabindex="0" role="application"></canvas>
+<div id="dock"><div id="tools"><button class="tool" id="undo" data-a="undo"><svg width="20" height="20" viewBox="0 0 24 24" stroke-width="2.400"><path d="M8 4L3 9l5 5M3 9h11a6 6 0 0 1 0 12h-3"/></svg>Undo</button><button class="tool" id="redo" data-a="redo"><svg width="20" height="20" viewBox="0 0 24 24" stroke-width="2.400"><path d="M16 4l5 5-5 5M21 9H10a6 6 0 0 0 0 12h3"/></svg>Redo</button><button class="tool" id="clear" data-a="clear"><svg width="20" height="20" viewBox="0 0 24 24" stroke-width="2.400"><path d="M5 5l14 14M19 5L5 19"/></svg>Clear</button></div>
+<div id="keys"></div>
+<div id="won" class="off"><div><b id="wonT"></b><span id="wonS"></span></div><button class="cta" id="next" data-a="next"></button></div></div>
+<div id="toast"><div id="toasted"></div></div></div>
+<div id="pop"></div>
+<div id="veil"></div>
+<div id="menu"><button class="item" data-a="rules">How to play</button><button class="item" data-a="skip">Get a different level</button><button class="item" data-a="settings">Settings</button></div>
+<div id="sheet" class="sheet" role="dialog" aria-labelledby="sheetT"><div class="grab"></div><div class="bar"><h3 id="sheetT"></h3><button class="done" data-a="close">Done</button></div><div class="body" id="sheetBody"></div></div>
+<div id="veil2"></div>
+<div id="alert" role="alertdialog" aria-labelledby="alertT"><b id="alertT"></b><p id="alertP"></p><div><button data-a="close">Cancel</button><button class="red" id="yes" data-a="yes"></button></div></div>
+<div id="live" aria-live="polite"></div>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>/*CORE*//*UI*/</script></body></html>
